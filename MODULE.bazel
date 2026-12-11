@@ -18,7 +18,7 @@ bazel_dep(name = "rules_dejagnu", version = "0.0.1", dev_dependency = True)
 # Not in BCR
 git_override(
     module_name = "rules_dejagnu",
-    commit = "6d1d42ad9c8e3dda891ad77ffae1d49f35067790",
+    commit = "08d2bda1815f70eac752abe061811a727f2339a9",
     remote = "https://github.com/jaqx0r/rules_dejagnu.git",
 )
 
